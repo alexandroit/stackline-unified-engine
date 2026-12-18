@@ -1,6 +1,6 @@
 {
   "name": "@stackline/unified-engine",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Process files with unified plugins, configuration, and ignore rules using the unified-engine 10 callback API",
   "license": "MIT",
   "keywords": [

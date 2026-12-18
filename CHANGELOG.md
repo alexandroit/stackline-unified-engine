@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.6 - 2026-12-18
+
+- Development and build dependencies moved to fixed releases: `glob` 14.0.9 (CVE-2026-137196), `minimatch` 11.0.18 (CVE-2026-140006, CVE-2026-140007, CVE-2026-140008).
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities (previously 2).
+
 ## 1.0.5 - 2026-11-04
 
 - Upgrade glob to 14.0.3 and adopt the published load-plugin security update, preserving the callback API. Refresh the remaining Stackline dependencies and validate the published README.
